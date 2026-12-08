@@ -166,8 +166,44 @@
             
             <br>
 
+            <!-- Space / Floor Plan & Rental 항목 -->
+            <div class="list-item">Space & Rental</div>
+            <strong class="exhibit-item" onclick="showContent('rental-detail')">
+                전시장 도면 및 대관 공지
+            </strong>
+
+            <!-- Space & Rental 클릭 시 나타날 상세 내용 영역 -->
+            <div id="rental-detail" style="display: none; margin-top: 15px; margin-bottom: 25px;">
+                <div class="intro-text">멜론필드 전시장 도면 및 대관 공지입니다.
+
+- 위치: 인천광역시 제물포구 참외전로 13번길 2 1층
+- 공간 면적: 약 OO㎡ / 층고 약 O.Om (구 수협 금고 공간 포함)
+- 운영 현황: 2026년 개관전 종료 후 잠정 휴업 (2027년 2월 기획전 이후 대관 가능)
+- 대관 문의: 전시 기획안 및 희망 일정을 melonfield.kr@gmail.com 으로 발송
+
+<a href="files/floorplan.pdf" download style="text-decoration: underline;">도면 파일 다운로드 (PDF)</a></div>
+
+                <div style="margin-top: 30px;">
+                    <img src="images/space/floorplan.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                </div>
+            </div>
+
+            <br>
+
             <!-- Exhibition 항목 -->
             <div class="list-item">Exhibition</div>
+
+            <!-- 2027년 칸 -->
+            <strong class="exhibit-item" onclick="showContent('exhibition-2027-detail')">
+                2027
+            </strong>
+
+            <div id="exhibition-2027-detail" style="display: none; margin-top: 15px; margin-bottom: 25px;">
+                <div class="intro-text">2027년 2월 기획전 준비 중</div>
+            </div>
+
+            <!-- 2026년 칸 -->
             <strong class="exhibit-item" onclick="showContent('exhibition-detail')">
                 2026 정찬일(개인전) 《사랑한다 그러나 너만 빼고》
             </strong>
@@ -184,6 +220,20 @@
 아니, 그냥 다 모르겠고 러브 앤 피스1)다!<br><br>
 
 1) 러브 앤 피스 (Love & Peace): 1960~70년대 히피 문화, 베트남 전쟁 반대 운동과 함께 본격적으로 폭발한 문화적 키워드이다. 국가적 폭력과 전쟁, 사회적 통제에 맞서 무조건적인 사랑과 평화를 인류가 지향해야 할 최우선의 가치로 제시했다. 정찬일의 평소 태도를 볼 때 꽤나 히피 느낌이 있으며 더욱이 본인 입으로 자주 얘기한 인생의 슬로건이다.</div>
+
+                <!-- 정찬일 개인전 전시 사진 나열 영역 -->
+                <div style="margin-top: 30px;">
+                    <img src="images/26/정찬일/01.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                    <img src="images/26/정찬일/02.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                    <img src="images/26/정찬일/03.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                    <img src="images/26/정찬일/04.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                    <img src="images/26/정찬일/05.jpg" class="archive-img" loading="lazy">
+                    <div class="caption"></div>
+                </div>
             </div>    
         </div>
     </div>
@@ -203,9 +253,13 @@
 
   function goHome() {
     var historyDiv = document.getElementById('history-detail');
+    var rentalDiv = document.getElementById('rental-detail');
+    var exhibit2027Div = document.getElementById('exhibition-2027-detail');
     var exhibitDiv = document.getElementById('exhibition-detail');
     
     if (historyDiv) historyDiv.style.display = "none";
+    if (rentalDiv) rentalDiv.style.display = "none";
+    if (exhibit2027Div) exhibit2027Div.style.display = "none";
     if (exhibitDiv) exhibitDiv.style.display = "none";
   }
 </script>
